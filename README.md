@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>   🛜 Wifi Analyser - Per-room Wi-Fi coverage meter built for my Dormitory<br>   🪩 Berend (not public yet) - An online event registration platform designed to replace physical bureaucracy<br>   🏢 Roomman (not public yet) - An online room booking and room layout management platform <br>🌱 I’m currently learning<br>   🎓 ELTE - Computer Science - Bachelor's degree<br>   🐍 Python - SQLAlchemy, FastAPI, Pydantic, PySide6, some data science...<br>   🌐 Frontend development - React and other web technologies
+🔭 I’m currently working on<br>   🛜 Wifi Analyser - Per-room Wi-Fi coverage meter built for my Dormitory<br>   🪩 Agora (not public yet) - An online event registration platform designed to replace physical bureaucracy<br>   🏢 Roomman (not public yet) - An online room booking and room layout management platform <br>🌱 I’m currently learning<br>   🎓 ELTE - Computer Science - Bachelor's degree<br>   🐍 Python - SQLAlchemy, FastAPI, Pydantic, PySide6, some data science...<br>   🌐 Frontend development - React and other web technologies
 
 
 ## 🌐 Socials:
